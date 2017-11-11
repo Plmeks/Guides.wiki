@@ -1,9 +1,9 @@
 1. Install npm: 
-2. Install express: 
-$ npm install express-generator -g 
-$ express --view=ejs 
-OR 
-$ express --view=ejs myapp 
+2. Install express:  
+$ npm install express-generator -g  
+$ express --view=ejs  
+OR  
+$ express --view=ejs myapp  
 $ npm start 
 3. Angular install: 
 $ npm install -g @angular/cli 
