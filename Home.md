@@ -16,3 +16,5 @@ for existing project:
 $ ng set defaults.styleExt scss  
 5. Angular generate component:  
 $ ng generate component name  
+6. Github:  
+6.1 Create repository
